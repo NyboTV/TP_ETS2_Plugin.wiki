@@ -1,4 +1,4 @@
-### Custom Pages
+## Custom Pages
 
 The best way to learn how to create your own page, is to look up an Example.
 
