@@ -153,3 +153,7 @@
 
 
 ## Actions
+
+| Action                    | Description                                           |
+|---------------------------|:-----------------------------------------------------:|
+| Open/Close Settings       | Opens or Closes the Settings Menu                     |
