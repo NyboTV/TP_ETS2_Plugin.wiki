@@ -14,11 +14,11 @@ Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master
 
 Preview: 
 
-<img src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/preview.jpg?raw=true" 
-     width="400" 
-     height="250" />
+<img src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/preview.jpg?raw=true" width="400" height="250" />
 
 
 Download: [Custom Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ATS_-_page_v_1.0.tpz)
+
+
 
 ### Dashboard by ...
