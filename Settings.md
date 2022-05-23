@@ -1,0 +1,38 @@
+# Settings
+
+## Supported Currency's
+| Code | Name                 | With Symbol |
+|------|----------------------|-------------|
+| EUR  | Euro                 |     Yes     |
+| USD  | United States Dollar |     Yes     |
+| CAD  | Canadian Dollar      |     Yes     |
+| GBP  | Pound Sterling       |     Yes     |
+| DDK  | Danish Krone         |     Yes     |
+| HKD  | Hong Kong Dollar     |     Yes     |
+| ISK  | Icelandic Króna      |     Yes     |
+| PHP  | Philippine Peso      |     Yes     |
+| HUF  | Hungarian Forint     |     Yes     |
+| CZK  | Czech Koruna         |     Yes     |
+| SEK  | Swedish Krona        |     Yes     |
+| PLN  | Polish złoty         |     Yes     |
+| KRW  | South Korean Won     |     Yes     |
+| AUD  | Australian Dollar    |     No      |
+| RON  | Romanian Leu         |     No      |
+| IDR  | Indonesian Rupiah    |     No      |
+| INR  | Indian Rupee         |     No      |
+| BRL  | Brazilian Real       |     No      |
+| RUB  | Russian Ruble        |     No      |
+| HRK  | Croatian Kuna        |     No      |
+| JPY  | Japanse Yen          |     No      |
+| TBH  | Thai Baht            |     No      |
+| CHF  | Swiss Franc          |     No      |
+| SGD  | Singapore Dollar     |     No      |
+| BGN  | Bulgarian Lev        |     No      |
+| TRY  | Turkish Lira         |     No      |
+| CNY  | Chinese Renminbi     |     No      |
+| NOK  | Norwegian Krone      |     No      |
+| NZD  | New Zealand Dollar   |     No      |
+| ZAR  | South African Rand   |     No      |
+| MXN  | Mexican Peso         |     No      |
+| ILS  | Israeli Shekel       |     No      |
+| MYR  | Malaysian Ringgit    |     No      | 
