@@ -1,11 +1,13 @@
-# Events
+# ETS2 Dashboard Plugin Data
+
+## Events
 
 
 
 
-# States
+## States
 
-## Game States
+### Game States
 
 
-# Actions
+## Actions
