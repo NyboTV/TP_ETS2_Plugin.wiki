@@ -1,7 +1,5 @@
 # ETS2 Dashboard Plugin Wiki
 
-CURRENTLY IN WORK!!
-
 - [TouchPortal ETS2 Dashboard Plugin](#tp_ets2_plugin)
   - [Events](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#events)
   - [States](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#states)
@@ -14,6 +12,7 @@ CURRENTLY IN WORK!!
     - [Job States](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#job-states)
     - [Navigation States](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#navigation-states)
     - [TruckersMP States](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#truckersmp-states)
+  - [Actions](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#actions)
   - [Settings](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#settings)
     - [Supported Currency's](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#Supported-Currency's)
   - [Issues](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Issues)
