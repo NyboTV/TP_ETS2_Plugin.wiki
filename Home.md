@@ -15,5 +15,6 @@
   - [Actions](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#actions)
   - [Settings](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Settings)
     - [Supported Currency's](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Settings#supported-currencys)
-  - [Custom Page](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Custom-Pages)
-    - [Custom Page](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Custom-Pages#own-custom-page)
+  - [Pages](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Pages)
+    - [Your Custom Page](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Custom-Pages#own-custom-page)
+    - [Other Custom Page](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Custom-Pages#other-custom-page)
