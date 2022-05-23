@@ -19,6 +19,3 @@ Preview:
 
 Download: [Custom Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ATS_-_page_v_1.0.tpz)
 
-
-
-### Dashboard by ...
