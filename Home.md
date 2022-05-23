@@ -15,4 +15,3 @@
   - [Actions](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#actions)
   - [Settings](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#settings)
     - [Supported Currency's](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#Supported-Currency's)
-  - [Issues](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Issues)
