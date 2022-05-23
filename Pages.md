@@ -8,7 +8,7 @@ Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master
 
 
 
-## Custom Pages by Users
+## Other Custom Pages
 
 ### Dashboard by Gargamosch
 
