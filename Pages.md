@@ -15,8 +15,8 @@ Name: ATS Truck Control Dashboard 2.0
 
 Preview: 
 
-<img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/preview.jpg?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/preview.jpg?raw=true" width="400" height="250" />
+<img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/preview.jpg?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/preview.jpg?raw=true" width="400" height="250" />
 
 
-Download: [ATS Truck Control Dashboard 2.0](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ATS_Truck_Control_Dashboard_2.0.tpz)
+Download: [ATS Truck Control Dashboard 2.0](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0.tpz)
 
