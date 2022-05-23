@@ -13,5 +13,5 @@
     - [Navigation States](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#navigation-states)
     - [TruckersMP States](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#truckersmp-states)
   - [Actions](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#actions)
-  - [Settings](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)#settings)
+  - [Settings](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Settings)
     - [Supported Currency's](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Settings#supported-currencys)
