@@ -12,6 +12,7 @@ Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master
 
 ### Dashboard by Gargamosch
 Name: ATS Truck Control Dashboard 2.0
+
 Preview: 
 
 <img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/preview.jpg?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/preview.jpg?raw=true" width="400" height="250" />
