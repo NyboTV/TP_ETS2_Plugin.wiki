@@ -16,3 +16,5 @@
   - [Settings](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Settings)
     - [Supported Currency's](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Settings#supported-currencys)
   - [Custom Page](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Custom-Pages)
+    - [Custom Page by Users](
+Download: [Custom Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ATS_-_page_v_1.0.tpz)
