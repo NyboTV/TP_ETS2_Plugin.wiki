@@ -72,6 +72,7 @@
 | WipersOn                  | Shows if your Wipers are on                           | true/false            |
 | ParkBrakeOn               | Shows if your ParkBrake is on                         | true/false            |
 | MotorBrakeOn              | Shows if your MotorBrake is on                        | true/false            |
+| Retarder                  | Shows on which Step the Retarder is                   | Dynamic Text [1,2,3]  |
 |                           |                                                       |                       |
 | Fuel                      | Shows your current Fuel                               | Dynamic Text          |
 | AdBlue                    | Shows your current AdBlue                             | Dynamic Text          |
