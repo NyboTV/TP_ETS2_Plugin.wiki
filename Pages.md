@@ -20,3 +20,5 @@ Preview:
 
 Download: [ATS Truck Control Dashboard 2.0](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0.tpz)
 
+Download: [ATS Truck Control Dashboard 2.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0_Ger_Edition.tpz)
+
