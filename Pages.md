@@ -38,7 +38,7 @@ Download: [Gauge Style](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Page
 Please read how to replace the Gauge [here](#how-to-replace-the-gauge-style)
 
 
-## How to replace the Gauge Style
+# How to replace the Gauge Style
 
 Want to create your own gauge style? If you want to create your own style: Please make sure NOT to change the positions of the numbers and/or the degrees of the arrow! Currently it is only allowed to change the color, the design (Whether Retro or Modern) or the font.
 
