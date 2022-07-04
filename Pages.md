@@ -25,6 +25,13 @@ Download: [ATS Truck Control Dashboard 2.0 German Edition](https://github.com/Ny
 
 ### ATS Truck Control Dashboard 3.0
 
+For the switch-buttons (Wiper, Motorbreak Level and Gearselect you need to setup an UP and DOWN key binding in the game settings. The easiest way is to open the edit control screen in TP and see which key-bindings I used.
+For all other Buttons set your bindings accordingly.
+The differential lock is only a simple Button on / off mechanic since the API does not offer a value for it. 
+There is a Button called Cruise Control Automatic - if it is switched on and then cruise control gets activated either by on/off or the resume button, the Truck will automatically adjust the cruise control speed to the allowed speed limit and always do so if the speed limit changes or cruise control is activated. And don't worry if the numbers jump for a moment. In the end it will set the right speed.
+All is done now with the advanced IF statement so no need for Z-Tools anymore. You only need the ETS/ATS plugin and my page
+
+
 Preview: 
 
 <img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" width="400" height="250" />
@@ -37,13 +44,6 @@ Download: [ATS Truck Control Dashboard 3.0 German Edition](https://github.com/Ny
 Download: [Gauge Style](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/images)
 
 Please read how to replace the Gauge [here](#how-to-replace-the-gauge-style)
-
-### Designer Words: 
-For the switch-buttons (Wiper, Motorbreak Level and Gearselect you need to setup an UP and DOWN key binding in the game settings. The easiest way is to open the edit control screen in TP and see which key-bindings I used.
-For all other Buttons set your bindings accordingly.
-The differential lock is only a simple Button on / off mechanic since the API does not offer a value for it. 
-There is a Button called Cruise Control Automatic - if it is switched on and then cruise control gets activated either by on/off or the resume button, the Truck will automatically adjust the cruise control speed to the allowed speed limit and always do so if the speed limit changes or cruise control is activated. And don't worry if the numbers jump for a moment. In the end it will set the right speed.
-All is done now with the advanced IF statement so no need for Z-Tools anymore. You only need the ETS/ATS plugin and my page
 
 
 # How to replace the Gauge Style
