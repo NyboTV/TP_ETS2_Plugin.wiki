@@ -35,6 +35,7 @@ Download: [ATS Truck Control Dashboard 3.0](https://github.com/NyboTV/TP_ETS2_Pl
 Download: [ATS Truck Control Dashboard 3.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0_Ger_Edition.tpz)
 
 Download: [Gauge Style](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/images)
+
 Please read how to replace the Gauge [here](#how-to-replace-the-gauge-style)
 
 
