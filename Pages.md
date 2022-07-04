@@ -25,6 +25,7 @@ Download: [ATS Truck Control Dashboard 2.0 German Edition](https://github.com/Ny
 
 ### ATS Truck Control Dashboard 3.0
 
+Gargamosch:
 For the switch-buttons (Wiper, Motorbreak Level and Gearselect you need to setup an UP and DOWN key binding in the game settings. The easiest way is to open the edit control screen in TP and see which key-bindings I used.
 For all other Buttons set your bindings accordingly.
 The differential lock is only a simple Button on / off mechanic since the API does not offer a value for it. 
