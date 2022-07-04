@@ -38,7 +38,7 @@ Download: [Gauge Style](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Page
 
 Please read how to replace the Gauge [here](#how-to-replace-the-gauge-style)
 
-Designer Words: 
+### Designer Words: 
 For the switch-buttons (Wiper, Motorbreak Level and Gearselect you need to setup an UP and DOWN key binding in the game settings. The easiest way is to open the edit control screen in TP and see which key-bindings I used.
 For all other Buttons set your bindings accordingly.
 The differential lock is only a simple Button on / off mechanic since the API does not offer a value for it. 
