@@ -11,7 +11,7 @@ Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master
 # User Pages
 
 ## Dashboard by Gargamosch 
-### Name: ATS Truck Control Dashboard 2.0
+### ATS Truck Control Dashboard 2.0
 
 Preview: 
 
@@ -23,11 +23,11 @@ Download: [ATS Truck Control Dashboard 2.0](https://github.com/NyboTV/TP_ETS2_Pl
 Download: [ATS Truck Control Dashboard 2.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0_Ger_Edition.tpz)
 
 
-### Name: ATS Truck Control Dashboard 3.0
+### ATS Truck Control Dashboard 3.0
 
 Preview: 
 
-<img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.jpg?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.jpg?raw=true" width="400" height="250" />
+<img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" width="400" height="250" />
 
 
 Download: [ATS Truck Control Dashboard 3.0](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_3.0.tpz)
