@@ -1,5 +1,15 @@
 # Settings
 
+## Button Settings
+| Button   | Description                       |
+| Currency | Changes the Unit for the Currency |
+| Speed    | Changes the Unit for your Speed   |
+| Fluid    | Changes the Unit for your Fluid   |
+| Weight   | Changes the Unit for your Weight  |
+| Temp     | Changes the Unit for your Temp    |
+
+
+
 ## Supported Currency's
 | Code | Name                 | With Symbol |
 |------|----------------------|-------------|
