@@ -97,6 +97,12 @@
 | BlinkerRightOn            | Shows if your Blinker Right is On                     | true/false            |
 | HazardLightsOn            | Shows if your Hazard Lights are On                    | true/false            |
 |                           |                                                       |                       |
+| Wear Engine               | Shows the Damage of your Engine                       | Dynamic Text          |
+| Wear Transmission         | Shows the Damage of your Transmission                 | Dynamic Text          |
+| Wear Cabin                | Shows the Damage of your Cabin                        | Dynamic Text          |
+| Wear Chassis              | Shows the Damage of your Chassis                      | Dynamic Text          |
+| Wear Wheels               | Shows the Damage of your Wheels                       | Dynamic Text          |
+|                           |                                                       |                       |
 | LightsDashboardValue      | Shows the Value of the Dashboard                      | Dynamic Text          |
 | LightsDashboardOn         | Shows if the Dashboard Light is On                    | true/false            |
 | LightsParkingOn           | Shows if the Parking Lights are On                    | true/false            |
@@ -116,10 +122,17 @@
 | TrailerName               | Shows the Trailer Name (If one has an Name)           | Dynamic Text          |
 | TrailerChainType          | Shows what kind of Trailer is it (Single, Double)     | Dynamic Text          |
 |                           |                                                       |                       |
+| Cargo                     | Shows loaded Cargo                                    | Dynamic Text          |
+| Cargo ID                  | Shows loaded Cargo ID                                 | Dynamic Text          |
+|                           |                                                       |                       |
 | CargoLoaded               | Shows if Cargo is Loaded                              | true/false            |
 | CargoType                 | Shows what kind of Cargo is Loaded                    | Dynamic Text          |
 | CargoDamage               | Shows the Cargo Damage                                | Dynamic Text          |
 | CargoMass                 | Shows the Cargo Weight                                | Dynamic Text          |
+|                           |                                                       |                       |
+| Wear Trailer              | Shows the Damage of the Trailer                       | Dynamic Text          |
+| Wear Chassis              | Shows the Damage of the Trailer Chassis               | Dynamic Text          |
+| Wear Wheels               | Shows the Damage of the Trailer Wheels                | Dynamic Text          |
 
 
 ### Job States
@@ -132,7 +145,6 @@
 | JobSourceCompany          | Shows the Source Company of the Current Job           | Dynamic Text          |
 | JobDestinationCity        | Shows the Destination City of the Current Job         | Dynamic Text          |
 | JobDestinationCompany     | Shows the Destination Company of the Current Job      | Dynamic Text          |
-| JobEstimatedDistance      | Shows the Estimated Distance of the Current Job       | Dynamic Text          |
 
 ### Navigation States
     
@@ -140,6 +152,8 @@
 |---------------------------|:-----------------------------------------------------:|----------------------:|
 | SpeedLimit                | Shows the Speedlimit of the Road                      | Dynamic Text          |
 | SpeedLimitSign            | Shows the Speedlimit of the Road as an Image          | Dynamic Image         |
+| EstimatedDistance         | Shows the Estimated Distance                          | Dynamic Text          |
+| EstimatedTime             | Shows the Estimated Time                              | Dynamic Text          |
 
 ### TruckersMP States
 
