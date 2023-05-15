@@ -2,6 +2,7 @@
 
 ## Button Settings
 | Button   | Description                       |
+|----------|-----------------------------------|
 | Currency | Changes the Unit for the Currency |
 | Speed    | Changes the Unit for your Speed   |
 | Fluid    | Changes the Unit for your Fluid   |
