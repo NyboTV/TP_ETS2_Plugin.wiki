@@ -12,7 +12,7 @@ Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master
 
 ## Dashboard by Gargamosch 
 ### ATS Truck Control Dashboard 2.0
-### Only up to Version 2.8.0 !!!
+Only up to Version 2.8.0 !!!
 
 Preview: 
 
