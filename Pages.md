@@ -38,7 +38,8 @@ Preview:
 <img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" width="400" height="250" />
 
 
-Download: [ATS Truck Control Dashboard 3.0] [Only up to Version 2.7.0!!!](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0.tpz)
+Download: [ATS Truck Control Dashboard 3.0]
+(https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0.tpz)
 
 Download: [ATS Truck Control Dashboard 3.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0_Ger_Edition.tpz)
 
