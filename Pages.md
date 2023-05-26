@@ -6,7 +6,8 @@ Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master
 
 
 
-
+--------------------------------------------------------------
+--------------------------------------------------------------
 
 # User Pages
 
@@ -54,7 +55,7 @@ Please read how to replace the Gauge [here](#how-to-replace-the-gauge-style)
 
 Still in Progress...
 
-
+-------------------------------------------------------------------------
 
 # How to replace the Gauge Style
 
