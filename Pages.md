@@ -12,7 +12,7 @@ Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master
 # User Pages
 
 ## Dashboard by Gargamosch 
-### ATS Truck Control Dashboard 2.0 [Only up to Version 2.7.0!!!]
+### ATS Truck Control Dashboard 2.0 [Only up to Version 2.6.0!!!]
 
 Preview: 
 
@@ -25,7 +25,7 @@ Download: [ATS Truck Control Dashboard 2.0 German Edition](https://github.com/Ny
 
 -------------------------------------------------------------------------
 
-### ATS Truck Control Dashboard 3.0 [Only up to Version 2.7.0!!!]
+### ATS Truck Control Dashboard 3.0 [Only up to Version 2.6.0!!!]
 
 Gargamosch:
 For the switch-buttons (Wiper, Motorbreak Level and Gearselect you need to setup an UP and DOWN key binding in the game settings. The easiest way is to open the edit control screen in TP and see which key-bindings I used.
