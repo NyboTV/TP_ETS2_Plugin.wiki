@@ -22,6 +22,7 @@ Download: [ATS Truck Control Dashboard 2.0](https://github.com/NyboTV/TP_ETS2_Pl
 
 Download: [ATS Truck Control Dashboard 2.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0_Ger_Edition.tpz)
 
+-------------------------------------------------------------------------
 
 ### ATS Truck Control Dashboard 3.0 [Only up to Version 2.7.0!!!]
 
@@ -47,6 +48,7 @@ Download: [Gauge Style](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Page
 
 Please read how to replace the Gauge [here](#how-to-replace-the-gauge-style)
 
+------------------------------------------------------------------------
 
 ### ATS Truck Control Dashboard 4.0
 
