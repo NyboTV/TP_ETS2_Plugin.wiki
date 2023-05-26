@@ -11,8 +11,7 @@ Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master
 # User Pages
 
 ## Dashboard by Gargamosch 
-### ATS Truck Control Dashboard 2.0
-Only up to Version 2.8.0 !!!
+### ATS Truck Control Dashboard 2.0 [Only up to Version 2.8.0!!!]
 
 Preview: 
 
@@ -24,8 +23,7 @@ Download: [ATS Truck Control Dashboard 2.0](https://github.com/NyboTV/TP_ETS2_Pl
 Download: [ATS Truck Control Dashboard 2.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0_Ger_Edition.tpz)
 
 
-### ATS Truck Control Dashboard 3.0
-### Only up to Version 2.8.0 !!!
+### ATS Truck Control Dashboard 3.0 [Only up to Version 2.8.0!!!]
 
 Gargamosch:
 For the switch-buttons (Wiper, Motorbreak Level and Gearselect you need to setup an UP and DOWN key binding in the game settings. The easiest way is to open the edit control screen in TP and see which key-bindings I used.
@@ -40,7 +38,7 @@ Preview:
 <img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" width="400" height="250" />
 
 
-Download: [ATS Truck Control Dashboard 3.0](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0.tpz)
+Download: [ATS Truck Control Dashboard 3.0] [Only up to Version 2.8.0!!!](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0.tpz)
 
 Download: [ATS Truck Control Dashboard 3.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0_Ger_Edition.tpz)
 
