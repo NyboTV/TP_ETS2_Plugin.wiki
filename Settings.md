@@ -10,6 +10,9 @@
 | Temp     | Changes the Unit for your Temp    |
 
 
+## Refresh Interval
+Currently you can choose between 50ms and how long you want to wait :D
+
 
 ## Supported Currency's
 | Code | Name                 | With Symbol |
