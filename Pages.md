@@ -4,6 +4,7 @@ The best way to learn how to create your own page, is to look up an Example.
 
 Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/example/ETS2_Dashboard_Default.tpz) and see how it works!
 [German Version here](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/example/ETS2_Dashboard_Default_GER-Version.tpz)
+
 Both Pages made by Gargamosch
 
 
