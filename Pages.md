@@ -1,11 +1,6 @@
 # Own Page
 
-The best way to learn how to create your own page, is to look up an Example.
-
-Download this [Example Page](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/example/ETS2_Dashboard_Default.tpz) and see how it works!
-([German Version here](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/example/ETS2_Dashboard_Default_GER-Version.tpz))
-
-Both Pages made by Gargamosch
+The best way to learn how to create your own page, is to look up the Default Page.
 
 
 --------------------------------------------------------------
@@ -18,12 +13,12 @@ Both Pages made by Gargamosch
 
 Preview: 
 
-<img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/preview.jpg?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/preview.jpg?raw=true" width="400" height="250" />
+<img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats_truck_control_dashboard_2.0/preview.jpg?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats_truck_control_dashboard_2.0/preview.jpg?raw=true" width="400" height="250" />
 
 
-Download: [ATS Truck Control Dashboard 2.0](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0.tpz)
+Download: [ATS Truck Control Dashboard 2.0](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0.tpz)
 
-Download: [ATS Truck Control Dashboard 2.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0_Ger_Edition.tpz)
+Download: [ATS Truck Control Dashboard 2.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_2.0/ATS_Truck_Control_Dashboard_2.0_Ger_Edition.tpz)
 
 -------------------------------------------------------------------------
 
@@ -39,12 +34,12 @@ All is done now with the advanced IF statement so no need for Z-Tools anymore. Y
 
 Preview: 
 
-<img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" width="400" height="250" />
+<img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats_truck_control_dashboard_3.0/preview.png?raw=true" width="400" height="250" />
 
 
-Download: [ATS Truck Control Dashboard 3.0](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0.tpz)
+Download: [ATS Truck Control Dashboard 3.0](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0.tpz)
 
-Download: [ATS Truck Control Dashboard 3.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/custom/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0_Ger_Edition.tpz)
+Download: [ATS Truck Control Dashboard 3.0 German Edition](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_3.0/ATS_Truck_Control_Dashboard_3.0_Ger_Edition.tpz)
 
 
 ------------------------------------------------------------------------
