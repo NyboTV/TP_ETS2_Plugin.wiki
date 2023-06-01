@@ -13,6 +13,13 @@
 ## Refresh Interval
 Currently you can choose between 50ms and how long you want to wait :D
 
+## TruckersMP Server
+You can choose the TMP Server by enterin the Server ID.
+
+## Time Format
+Supported Time Formats:
+EU / US
+
 
 ## Supported Currency's
 | Code | Name                 | With Symbol |
