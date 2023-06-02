@@ -74,6 +74,9 @@ Fahrenheit / Celsius
 ## TruckersMP Server
 You can choose the TMP Server by enterin the Server ID.
 
+## PreRelease
+Enables Test Features and downloads latest Pre-Release
+True / False
 
 
 
