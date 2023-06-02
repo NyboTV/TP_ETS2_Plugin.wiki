@@ -1,6 +1,6 @@
 # Settings
 
-## Button Settings
+## Button Settings (Only up to Ver. 2.8.*)
 | Button   | Description                       |
 |----------|-----------------------------------|
 | Currency | Changes the Unit for the Currency |
@@ -12,13 +12,6 @@
 
 ## Refresh Interval
 Currently you can choose between 50ms and how long you want to wait :D
-
-## TruckersMP Server
-You can choose the TMP Server by enterin the Server ID.
-
-## Time Format
-Supported Time Formats:
-EU / US
 
 
 ## Supported Currency's
@@ -57,3 +50,31 @@ EU / US
 | MXN  | Mexican Peso         |     No      |
 | ILS  | Israeli Shekel       |     No      |
 | MYR  | Malaysian Ringgit    |     No      | 
+
+## Time Format
+Supported Time Formats:
+EU / US
+
+## Unit
+Supported Units:
+Miles / Kilometer
+
+## Fluid 
+Supported Fluid:
+Gallons / Liters 
+
+## Weight
+Supported Weight:
+Pounds / Tons
+
+## Temperature
+Supported Temp.:
+Fahrenheit / Celsius
+
+## TruckersMP Server
+You can choose the TMP Server by enterin the Server ID.
+
+
+
+
+
