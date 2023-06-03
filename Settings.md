@@ -74,6 +74,9 @@ Fahrenheit / Celsius
 ## TruckersMP Server
 You can choose the TMP Server by enterin the Server ID.
 
+## AutoUpdate
+If you want AutoUpdates just let it on "True" if not, set it to "False"
+
 ## PreRelease
 Enables Test Features and downloads latest Pre-Release
 True / False
