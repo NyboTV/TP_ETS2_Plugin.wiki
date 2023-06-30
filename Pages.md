@@ -48,6 +48,7 @@ Download: [ATS Truck Control Dashboard 3.0 German Edition](https://github.com/Ny
 
 Gargamosch:
 Here is a ReadMe how to use my Page: 
+This Page Requires Plugin Version 3.2.6+
 
 Preview: 
 
