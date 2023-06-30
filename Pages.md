@@ -47,7 +47,7 @@ Download: [ATS Truck Control Dashboard 3.0 German Edition](https://github.com/Ny
 ### ATS Truck Control Dashboard 4.0
 
 Gargamosch:
-Here is a ReadMe how to use my Page: 
+Here is a ReadMe how to use my Page: [Click Me](https://raw.githubusercontent.com/NyboTV/TP_ETS2_Plugin/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/Readme.txt)
 This Page Requires Plugin Version 3.2.6+
 
 Preview: 
