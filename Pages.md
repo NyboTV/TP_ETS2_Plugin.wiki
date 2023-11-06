@@ -20,7 +20,7 @@ Preview:
 <img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/preview1.png?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/preview1.png?raw=true" width="400" height="250" />
 <img href="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/preview2.png?raw=true" src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/preview2.png?raw=true" width="400" height="250" />
 
-Download: [ATS Truck Control Dashboard 4.0 - Page 1](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/ATS_3.2.6-EN-P1.tpz)
+Download: [ATS Truck Control Dashboard 4.0 - Page 1](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/ATS_3.2.6-EN-P1.tpz2)
 
 Download: [ATS Truck Control Dashboard 4.0 - Page 2](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/ATS_3.2.6-EN-P2.tpz)
 
