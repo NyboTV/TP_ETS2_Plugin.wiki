@@ -24,9 +24,9 @@ Download: [ATS Truck Control Dashboard 4.0 - Page 1](https://github.com/NyboTV/T
 
 Download: [ATS Truck Control Dashboard 4.0 - Page 2](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/ATS_3.2.6-EN-P2.tpz2)
 
-Download: (Currently OutOfDate! Read Release 3.4.0!) [ATS Truck Control Dashboard 4.0 German Edition - Page 1](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/ATS_3.2.6-DE-P1.tpz2)
+Download: [ATS Truck Control Dashboard 4.0 German Edition - Page 1](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/ATS_3.2.6-DE-P1.tpz2)
 
-Download: (Currently OutOfDate! Read Release 3.4.0!) [ATS Truck Control Dashboard 4.0 German Edition - Page 2](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/ATS_3.2.6-DE-P2.tpz2)
+Download: [ATS Truck Control Dashboard 4.0 German Edition - Page 2](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_4.0/ATS_3.2.6-DE-P2.tpz2)
 
 -------------------------------------------------------------------------
 
