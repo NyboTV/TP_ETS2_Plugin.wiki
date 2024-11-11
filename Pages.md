@@ -44,8 +44,11 @@ Preview:
 
 Download: [ATS Truck Control Dashboard 5.0 - Multi Language](https://github.com/NyboTV/TP_ETS2_Plugin/raw/master/Pages/official/gargamosch/ats_truck_control_dashboard_5.0/ATS_Advanced_Multilang.tpz2)
 
--------------------------------------------------------------------------
 
+
+
+-------------------------------------------------------------------------
+-------------------------------------------------------------------------
 # How to replace the Gauge Style
 
 Want to create your own gauge style? If you want to create your own style: Please make sure NOT to change the positions of the numbers and/or the degrees of the arrow! Currently it is only allowed to change the color, the design (Whether Retro or Modern) or the font.
