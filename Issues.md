@@ -33,7 +33,7 @@ Ensure that the Telemetry SDK was correctly installed during the initial setup p
 <br/>
 
 <div align="center">
-  <a href="Data_Reference.md">⬅️ Previous: Plugin Data Reference</a>
+  <a href="https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)">⬅️ Previous: Plugin Data Reference</a>
   &nbsp;&nbsp; | &nbsp;&nbsp;
-  <a href="Home.md">Back to Home 🏠</a>
+  <a href="https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Home">Back to Home 🏠</a>
 </div>
