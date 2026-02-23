@@ -12,15 +12,16 @@ This means Touch Portal is trying to interpret the generated Base64 Image as pla
 
 ### 2. Touch Portal is lagging or slow
 The plugin sends a massive amount of data to Touch Portal very rapidly. If your Touch Portal Desktop application is stuttering or your tablet is freezing, the polling rate is too fast for your system or network.
-- **Fix**: Open the Plugin Settings (`Settings -> Plugins -> TP_ETS2_Plugin`) and increase the **`Refresh_Interval`** from `200` to `400` or `500` milliseconds. This will slightly reduce gauge fluidity but drastically improve performance.
+- **Fix**: Open the Plugin Settings (`Settings -> Plugins -> TP_ETS2_Plugin`) and increase the **`Refresh_Interval`** from `50` to `200` or `500` milliseconds. This will slightly reduce gauge fluidity but drastically improve performance.
 
-### 3. Linux/Mac crashes on startup (Invalid ELF header)
-If your plugin crashes immediately on Linux or macOS with a `bad ELF header` or `invalid ELF header` error message, you likely downloaded a broken, manually bundled release instead of an official release, or your node environment is corrupt.
-- **Fix**: Please download the latest official `.tpp` file from our GitHub Releases page. Our build system uses WSL cross-compilation specifically to protect against this issue.
-
-### 4. Game is running, but no data is appearing
+### 3. Game is running, but no data is appearing
 Ensure that the Telemetry SDK was correctly installed during the initial setup prompt.
-- **Fix**: Navigate to `[Game Install Path]/bin/win_x64/plugins/`. Ensure that the `scs-telemetry.dll` exists in this folder. If it does not, you either declined the auto-install prompt, or it failed. You can reinstall it by triggering the plugin's Setup process again, or copying it manually.
+- **Fix**: The telemetry plugin (`scs-telemetry.dll`) must be placed inside your game's installation folder.
+    1. Open your Touch Portal Plugins folder: `%appdata%\TouchPortal\plugins\TP_ETS2_Plugin\bin\scs-sdk-plugin\windows`
+    2. Copy the file `scs-telemetry.dll`
+    3. Navigate to your game installation (e.g. `C:\Program Files (x86)\Steam\steamapps\common\Euro Truck Simulator 2`)
+    4. Go into the folder `bin\win_x64\plugins\` *(create the `plugins` folder if it does not exist)*
+    5. Paste the `scs-telemetry.dll` inside.
 
 ---
 
