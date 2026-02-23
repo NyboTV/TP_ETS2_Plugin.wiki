@@ -18,7 +18,6 @@ These settings appear in the Touch Portal Desktop app once the plugin is install
 | **PreRelease** | Opt-in to receive notifications for Beta/Pre-Release versions. | `false` |
 
 > [!TIP]
-> **Live Reloading**: The plugin reloads the `designs.json` every **5 seconds**. You don't need to restart the plugin to see your color changes happen in real-time on your tablet!  
 > **Currency**: If you use ATS, the default currency is USD. If you use ETS2, the default currency is EUR.
 ---
 
