@@ -76,7 +76,7 @@ You can tweak the thickness and fonts of elements using these multipliers:
 <br/>
 
 <div align="center">
-  <a href="Pages.md">⬅️ Previous: Dashboard Pages</a>
+  <a href="https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Pages">⬅️ Previous: Dashboard Pages</a>
   &nbsp;&nbsp; | &nbsp;&nbsp;
-  <a href="Data_Reference.md">Next: Plugin Data Reference ➔</a>
+  <a href="https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action)">Next: Plugin Data Reference ➔</a>
 </div>
