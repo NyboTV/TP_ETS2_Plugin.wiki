@@ -10,19 +10,20 @@ These settings appear in the Touch Portal Desktop app once the plugin is install
 
 | Setting Name | Description | Default |
 | :--- | :--- | :--- |
-| **Refresh_Interval** | Polling rate in milliseconds for game telemetry.<br>*(Lower = Smoother gauges, but higher CPU usage. Min: 50ms)* | `200` |
-| **Currency** | Three-letter currency code used to calculate your job income.<br>*(e.g., EUR, USD, GBP)* | `EUR` |
+| **Refresh_Interval** | Polling rate in milliseconds for game telemetry.<br>*(Lower = Smoother gauges, but higher CPU usage. Min: 50ms)* | `50` |
+| **Currency** | Three-letter currency code used to calculate your job income.<br>*(e.g., EUR, USD, GBP)* | `EUR/USD` |
 | **AutoUpdate** | Enable or disable the automatic new version check on startup. | `true` |
-| **OfflineMode** | If true, disables live currency conversion APIs to prevent errors when you have no internet access. | `false` |
+| **OfflineMode** | If true, disables all internet API requests (Auto-Updater and TruckersMP server fetching) to prevent errors when you have no connection. | `false` |
 | **TruckersMP_Server** | The Server ID used to fetch TruckersMP server statuses.<br>*(e.g., '1' for Simulation 1)* | `1` |
 | **PreRelease** | Opt-in to receive notifications for Beta/Pre-Release versions. | `false` |
 
+> [!TIP]
+> **Live Reloading**: The plugin reloads the `designs.json` every **5 seconds**. You don't need to restart the plugin to see your color changes happen in real-time on your tablet!
+> **Currency**: If you use ATS, the default currency is USD. If you use ETS2, the default currency is EUR.
 ---
 
 ## 💱 Supported Currencies
-The plugin uses an external API to convert the European Euro (base game currency) into your local currency. 
-
-If your **OfflineMode** is enabled, the plugin cannot fetch live data and will fall back to a `1:1` ratio.
+The plugin uses an internal reference file (`config/currency.json`) to convert the base game currency into your preferred local currency based on static exchange rates.
 
 *Commonly used codes:*
 - `EUR` (Euro)
