@@ -9,19 +9,19 @@ This documentation will help you understand all the features, states, and action
 
 The easiest way to get your dashboard running is to follow these steps in order:
 
-1. **[Configuration & Settings](Settings.md)** ⚙️
+1. **[Configuration & Settings](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Settings)** ⚙️
    Learn how to configure the plugin inside Touch Portal (Currencies, Refresh Rates, Units).
 
-2. **[Creating Dashboard Pages](Pages.md)** 📱
+2. **[Creating Dashboard Pages](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Pages)** 📱
    Learn how to bind dynamic text and gauges to your tablet, or download ready-to-use Community Dashboards.
 
-3. **[Customizing Gauge Designs](Design.md)** 🎨
+3. **[Customizing Gauge Designs](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Design)** 🎨
    Don't like the default look? Learn how to change the colors, needles, and backgrounds of the dynamic gauges.
 
-4. **[Plugin Data Reference](Data_Reference.md)** 📊
+4. **[Plugin Data Reference](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Plugin-Data-(Events,-States,-Action))** 📊
    A massive reference list of all `150+` game states (Speed, Damage, Cargo, Navigation) you can use on your buttons.
 
-5. **[Troubleshooting](Troubleshooting.md)** 🔧
+5. **[Troubleshooting](https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Issues)** 🔧
    Game not connecting? Values flickering? Find the solutions here.
 
 ---
@@ -29,5 +29,5 @@ The easiest way to get your dashboard running is to follow these steps in order:
 
 <div align="center">
   <b>Follow the guide:</b><br/>
-  <a href="Settings.md">Next: Configuration & Settings ➔</a>
+  <a href="https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Settings">Next: Configuration & Settings ➔</a>
 </div>
