@@ -48,7 +48,7 @@ Instead of text, some states generate interactive Base64 images (the needles mov
 <br/>
 
 <div align="center">
-  <a href="Settings.md">⬅️ Previous: Settings</a>
+  <a href="https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Settings">⬅️ Previous: Settings</a>
   &nbsp;&nbsp; | &nbsp;&nbsp;
-  <a href="Design.md">Next: Customizing Gauge Designs ➔</a>
+  <a href="https://github.com/NyboTV/TP_ETS2_Plugin/wiki/Design">Next: Customizing Gauge Designs ➔</a>
 </div>
