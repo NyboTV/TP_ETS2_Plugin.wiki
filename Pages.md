@@ -6,11 +6,14 @@ The core of the **ETS2 Dashboard Plugin** is the ability to turn your tablet int
 
 ## 🏎️ Community Dashboards
 
-![Gargamosch Preview](https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats-ets2/preview/page1.jpg?raw=true)
+<img src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats-ets2/preview/page1.jpg?raw=true" width="400">
+<img src="https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats-ets2/preview/page2.jpg?raw=true" width="400">
 
 The best way to get started is by installing a professional page layout created by our community members, like the **ATS & ETS2 Dashboard by Gargamosch**.
 
-*Instructions and downloads for Gargamosch’s Dashboard are available in multiple languages:*
+- 🔽 **Download Dashboard (.tpz2)**: [Click Here to Download](https://github.com/NyboTV/TP_ETS2_Plugin/blob/master/Pages/official/gargamosch/ats-ets2/ATS-ETS2.tpz2?raw=true)
+
+*Instructions for Gargamosch’s Dashboard are available in multiple languages:*
 - 🇬🇧 [English (EN)](https://raw.githubusercontent.com/NyboTV/TP_ETS2_Plugin/master/Pages/official/gargamosch/ats-ets2/readme/readme-en.pdf)
 - 🇩🇪 [Deutsch (DE)](https://raw.githubusercontent.com/NyboTV/TP_ETS2_Plugin/master/Pages/official/gargamosch/ats-ets2/readme/readme-de.pdf)
 - 🇪🇸 [Español (ES)](https://raw.githubusercontent.com/NyboTV/TP_ETS2_Plugin/master/Pages/official/gargamosch/ats-ets2/readme/readme-es.pdf)
